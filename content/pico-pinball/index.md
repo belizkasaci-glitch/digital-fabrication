@@ -156,6 +156,16 @@ One of the main things I learned from this project was how important measurement
 
 After 3D printing my designs, I attached the two flippers to the servo motors and mounted the cloud, star, and crescent-shaped obstacles on the arena. I chose red filament to create a consistent visual design.
 
-![Final assembly](final-pinball-1.jpeg)
+![Final assembly](final-pinball-1.webp)
 
-![Completed Pico-Pinball](final-pinball-2.jpeg)
+![Completed Pico-Pinball](final-pinball-2.webp)
+
+## Design Files
+
+The STL files used to 3D print the obstacles and flippers for my Pico-Pinball project are available below.
+
+- [Cloud](Bulut_Smooth.stl)
+- [Crescent](Hilal_Smooth.stl)
+- [Star](Yildiz_Smooth.stl)
+- [Left Flipper](Sol_Flipper_Smooth.stl)
+- [Right Flipper](Sag_Flipper_Smooth.stl)
