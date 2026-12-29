@@ -151,3 +151,11 @@ Once the printing is complete, my next steps are to:
 ## Reflection
 
 One of the main things I learned from this project was how important measurements are when combining different fabrication methods. The shape of an obstacle is not enough by itself; it also has to fit into the laser-cut board. The small clearance in the mounting pegs and the dimensions of the servo horn both affect how well the final pieces will work. My next step is to check these design decisions on the actual printed parts.
+
+## Final Assembly
+
+After 3D printing my designs, I attached the two flippers to the servo motors and mounted the cloud, star, and crescent-shaped obstacles on the arena. I chose red filament to create a consistent visual design.
+
+![Final assembly](final-pinball-1.webp)
+
+![Completed Pico-Pinball](final-pinball-2.webp)
